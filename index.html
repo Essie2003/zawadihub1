@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zawadi Box Nairobi — Cute & Affordable Gift Hampers</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Quicksand, Playfair Display, Pacifico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: {
+              50: '#FFF5F6',
+              100: '#FFE4E8',
+              200: '#FFCCD5',
+              300: '#FFB3C1',
+              400: '#F2849E',
+              500: '#E56B86',
+            },
+            cream: {
+              50: '#FFFDF9',
+              100: '#FDF7EE',
+              200: '#F8ECDB',
+              300: '#EFE0C9',
+            },
+            terracotta: {
+              400: '#D98C73',
+              500: '#C8725A',
+              600: '#B05D46',
+            },
+            cocoa: {
+              700: '#5C403A',
+              800: '#4A322D',
+              900: '#382420',
+            }
+          },
+          fontFamily: {
+            sans: ['Quicksand', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            script: ['Pacifico', 'cursive'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(200, 114, 90, 0.14)',
+            'card': '0 8px 24px -6px rgba(229, 107, 134, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF9;
+      color: #4A322D;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    /* Subtle polka-dot background accent */
+    .bg-dots {
+      background-image: radial-gradient(#F8D5DC 1.2px, transparent 1.2px);
+      background-size: 20px 20px;
+    }
+
+    /* Gentle floating animation for hero gift illustration */
+    @keyframes floatSlow {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(-1deg);
+      }
+
+      50% {
+        transform: translateY(-10px) rotate(1deg);
+      }
+    }
+
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+
+    /* Hide scrollbar for horizontal category pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Toast slide animation */
+    @keyframes toastIn {
+      from {
+        transform: translateY(20px) scale(0.95);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+    }
+
+    .toast-enter {
+      animation: toastIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-blush-200 selection:text-cocoa-900">
+
+  <!-- Top Announcement Ribbon -->
+  <div
+    class="bg-gradient-to-r from-blush-400 via-terracotta-400 to-blush-400 text-white text-xs sm:text-sm py-2 px-4 text-center font-semibold tracking-wide">
+    <span class="inline-flex items-center gap-1.5 justify-center">
+      <span>🎀</span> Same-day delivery across Nairobi &amp; Kiambu • Affordable hampers starting from <strong>KES
+        1,200</strong> <span>✨</span>
+    </span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-blush-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div
+          class="w-10 h-10 rounded-2xl bg-blush-100 border border-blush-200 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Cute Ribbon Gift SVG Icon -->
+          <svg class="w-6 h-6 text-terracotta-500" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+            <path d="M12 8v13"></path>
+            <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+            <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-script text-xl sm:text-2xl text-terracotta-600 tracking-wide">Zawadi Box</div>
+          <div class="text-[10px] uppercase tracking-[0.2em] font-bold text-blush-400 -mt-1">Nairobi</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-cocoa-700">
+        <a href="#shop" class="hover:text-terracotta-500 transition-colors">Shop Hampers</a>
+        <a href="#builder" class="hover:text-terracotta-500 transition-colors">Build Your Own</a>
+        <a href="#love" class="hover:text-terracotta-500 transition-colors">Customer Love</a>
+        <a href="#faq" class="hover:text-terracotta-500 transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <a href="#builder"
+          class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2.5 rounded-full bg-cream-200 text-cocoa-800 hover:bg-blush-100 transition-colors">
+          <span>✨</span> Custom Box
+        </a>
+        <button id="openCartBtn" type="button"
+          class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-sm shadow-soft transition-all active:scale-95">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">My Cart</span>
+          <span id="cartCountBadge"
+            class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-white text-terracotta-600 text-xs font-extrabold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-blush-50 via-cream-50 to-cream-50 bg-dots">
+      <!-- Soft decorative blobs -->
+      <div class="absolute -top-20 -left-20 w-72 h-72 bg-blush-200/40 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute top-10 -right-20 w-80 h-80 bg-cream-300/50 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <!-- Left Content -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-blush-200 text-terracotta-600 text-xs sm:text-sm font-bold shadow-sm mb-5">
+              <span>🚚</span> Same-day delivery across Nairobi &amp; Kiambu
+            </div>
+            <h1
+              class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-cocoa-900 leading-[1.12] tracking-tight">
+              Sweet little gift boxes, wrapped with <span class="font-script font-normal text-blush-500">love</span> in
+              Nairobi
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-cocoa-700 max-w-xl mx-auto lg:mx-0 font-medium leading-relaxed">
+              Thoughtful, aesthetic, and genuinely affordable hampers for birthdays, self-care days, anniversaries, and
+              “just because” moments. Starting from <span class="font-bold text-terracotta-600">KES 1,200</span>.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+              <a href="#shop"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-sm sm:text-base shadow-soft transition-all hover:-translate-y-0.5">
+                <i data-lucide="gift" class="w-4 h-4"></i>
+                Shop Cute Hampers
+              </a>
+              <a href="#builder"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-blush-50 text-cocoa-800 border-2 border-blush-200 font-bold text-sm sm:text-base transition-all hover:-translate-y-0.5">
+                <span>🎀</span>
+                Build Your Own Box
+              </a>
+            </div>
+
+            <!-- Trust Chips -->
+            <div
+              class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-cocoa-700/90">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2"
+                  class="w-4 h-4 text-blush-500"></i> Free handwritten note</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="smartphone"
+                  class="w-4 h-4 text-blush-500"></i> Easy M-Pesa payment</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="sparkles"
+                  class="w-4 h-4 text-blush-500"></i> Satin ribbon wrapping</span>
+            </div>
+          </div>
+
+          <!-- Right Cute SVG Illustration Card -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-sm sm:max-w-md">
+              <div
+                class="animate-float bg-white rounded-[2rem] p-6 sm:p-8 border-2 border-blush-100 shadow-soft text-center">
+                <!-- Cute Gift Box SVG -->
+                <svg viewBox="0 0 280 240" class="w-full h-auto mx-auto"
+                  aria-label="Illustrated pastel gift hamper box">
+                  <!-- Soft backdrop circle -->
+                  <circle cx="140" cy="128" r="96" fill="#FFE4E8" opacity="0.65" />
+                  <!-- Sparkles -->
+                  <path d="M52 68 L56 78 L66 82 L56 86 L52 96 L48 86 L38 82 L48 78 Z" fill="#D98C73" />
+                  <path d="M228 56 L231 64 L239 67 L231 70 L228 78 L225 70 L217 67 L225 64 Z" fill="#E56B86" />
+                  <circle cx="215" cy="112" r="4" fill="#F2849E" />
+                  <circle cx="64" cy="145" r="3.5" fill="#C8725A" />
+
+                  <!-- Items peeking out of the box -->
+                  <!-- Cute Mug -->
+                  <rect x="78" y="84" width="44" height="44" rx="10" fill="#FFFDF9" stroke="#C8725A"
+                    stroke-width="2.5" />
+                  <path d="M122 95 C134 95 134 115 122 115" fill="none" stroke="#C8725A" stroke-width="2.5" />
+                  <path
+                    d="M94 103 C94 99 99 99 100 103 C101 99 106 99 106 103 C106 108 100 112 100 112 C100 112 94 108 94 103 Z"
+                    fill="#E56B86" />
+
+                  <!-- Scented Candle -->
+                  <rect x="132" y="76" width="38" height="52" rx="6" fill="#F8ECDB" stroke="#C8725A"
+                    stroke-width="2.5" />
+                  <line x1="151" y1="68" x2="151" y2="76" stroke="#5C403A" stroke-width="2" />
+                  <path d="M151 54 C156 60 156 66 151 69 C146 66 146 60 151 54 Z" fill="#F59E0B" />
+                  <rect x="138" y="92" width="26" height="16" rx="3" fill="#FFE4E8" />
+
+                  <!-- Heart Chocolate / Card -->
+                  <rect x="176" y="88" width="34" height="42" rx="4" transform="rotate(10 193 109)" fill="#FFB3C1"
+                    stroke="#C8725A" stroke-width="2.5" />
+                  <path
+                    d="M192 104 C192 101 196 101 197 104 C198 101 202 101 202 104 C202 108 197 111 197 111 C197 111 192 108 192 104 Z"
+                    fill="#FFFDF9" />
+
+                  <!-- Hamper Box Base -->
+                  <rect x="56" y="124" width="168" height="84" rx="14" fill="#FFF5F6" stroke="#C8725A"
+                    stroke-width="3" />
+                  <!-- Box Lid Rim -->
+                  <rect x="48" y="116" width="184" height="22" rx="8" fill="#FFCCD5" stroke="#C8725A"
+                    stroke-width="3" />
+                  <!-- Vertical Ribbon -->
+                  <rect x="128" y="116" width="24" height="92" fill="#E56B86" opacity="0.9" />
+                  <!-- Ribbon Bow -->
+                  <path d="M140 120 C116 96 100 120 128 122 Z" fill="#E56B86" stroke="#C8725A" stroke-width="2" />
+                  <path d="M140 120 C164 96 180 120 152 122 Z" fill="#E56B86" stroke="#C8725A" stroke-width="2" />
+                  <circle cx="140" cy="121" r="7" fill="#D98C73" stroke="#FFFDF9" stroke-width="2" />
+                  <!-- Cute gift tag -->
+                  <rect x="166" y="150" width="44" height="24" rx="5" fill="#FFFDF9" stroke="#C8725A" stroke-width="1.8"
+                    transform="rotate(-8 188 162)" />
+                  <text x="188" y="166" text-anchor="middle" font-size="9" font-weight="700" fill="#B05D46"
+                    transform="rotate(-8 188 162)">For You ♥</text>
+                </svg>
+
+                <!-- Floating badge -->
+                <div
+                  class="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-cream-100 border border-cream-300 text-cocoa-800 text-xs sm:text-sm font-bold">
+                  <span>💖</span> Over <span class="text-terracotta-600">1,200+</span> happy smiles delivered in Nairobi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 & 3. CATEGORY FILTERS + CURATED HAMPERS GRID -->
+    <section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-blush-500">Curated with care</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Our Cute Gift Hampers</h2>
+        <p class="mt-2.5 text-sm sm:text-base text-cocoa-700 font-medium">
+          Every box comes packed in aesthetic pastel tissue, tied with a satin ribbon, and includes a free handwritten
+          message card.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="categoryTabs"
+        class="mt-8 flex items-center sm:justify-center gap-2.5 overflow-x-auto no-scrollbar pb-2 px-1">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Product Grid -->
+      <div id="hampersGrid" class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE "BUILD YOUR OWN HAMPER" SECTION -->
+    <section id="builder"
+      class="bg-gradient-to-b from-blush-50/80 to-cream-100 border-y border-blush-100 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span
+            class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-blush-200 text-xs font-bold text-terracotta-600 mb-3">
+            <span>🪄</span> Interactive Hamper Studio
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Build Your Own Hamper</h2>
+          <p class="mt-2.5 text-sm sm:text-base text-cocoa-700 font-medium">
+            Pick a cute box size, tap the goodies you love, and we’ll wrap it beautifully for you!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Box Size & Goodies Selection -->
+          <div class="lg:col-span-8 space-y-8">
+            <!-- Step 1: Choose Box Size -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border border-blush-100 shadow-card">
+              <h3 class="font-serif text-xl font-bold text-cocoa-900 flex items-center gap-2 mb-4">
+                <span
+                  class="w-7 h-7 rounded-full bg-blush-100 text-terracotta-600 text-sm font-sans font-extrabold flex items-center justify-center">1</span>
+                Choose Your Box Size
+              </h3>
+              <div id="boxSizeOptions" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                <!-- Rendered by JS -->
+              </div>
+            </div>
+
+            <!-- Step 2: Pick Affordable Items -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border border-blush-100 shadow-card">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <h3 class="font-serif text-xl font-bold text-cocoa-900 flex items-center gap-2">
+                  <span
+                    class="w-7 h-7 rounded-full bg-blush-100 text-terracotta-600 text-sm font-sans font-extrabold flex items-center justify-center">2</span>
+                  Add Cute Goodies
+                </h3>
+                <span id="builderCapacityHint"
+                  class="text-xs font-bold text-blush-500 bg-blush-50 px-3 py-1 rounded-full">0 items selected</span>
+              </div>
+              <div id="builderItemsGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
+                <!-- Rendered by JS -->
+              </div>
+            </div>
+
+            <!-- Step 3: Optional Free Note -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border border-blush-100 shadow-card">
+              <h3 class="font-serif text-xl font-bold text-cocoa-900 flex items-center gap-2 mb-3">
+                <span
+                  class="w-7 h-7 rounded-full bg-blush-100 text-terracotta-600 text-sm font-sans font-extrabold flex items-center justify-center">3</span>
+                Add a Free Handwritten Note
+              </h3>
+              <textarea id="customNoteInput" rows="2" maxlength="160"
+                placeholder="e.g., Happy Birthday Wanjiku! Hope your day is as sweet as you are 💕"
+                class="w-full rounded-2xl border border-blush-200 bg-cream-50/70 px-4 py-3 text-sm text-cocoa-800 placeholder:text-cocoa-700/45 focus:outline-none focus:ring-2 focus:ring-blush-300 transition"></textarea>
+            </div>
+          </div>
+
+          <!-- Right: Live Summary Card -->
+          <div class="lg:col-span-4 lg:sticky lg:top-24">
+            <div class="bg-white rounded-3xl p-6 border-2 border-blush-200 shadow-soft">
+              <div class="flex items-center justify-between border-b border-blush-100 pb-4 mb-4">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-blush-500">Your Custom
+                    Box</span>
+                  <h4 id="summaryBoxTitle" class="font-serif text-xl font-bold text-cocoa-900">Petite Box</h4>
+                </div>
+                <span class="text-3xl">🎁</span>
+              </div>
+
+              <div id="summaryItemsList" class="space-y-2.5 max-h-60 overflow-y-auto pr-1 text-sm">
+                <!-- Rendered by JS -->
+              </div>
+
+              <div class="border-t border-dashed border-blush-200 mt-5 pt-4 space-y-2">
+                <div class="flex justify-between text-sm font-semibold text-cocoa-700">
+                  <span>Box &amp; Ribbon Wrapping</span>
+                  <span id="summaryBoxPrice">KES 400</span>
+                </div>
+                <div class="flex justify-between text-sm font-semibold text-cocoa-700">
+                  <span>Selected Goodies</span>
+                  <span id="summaryItemsPrice">KES 0</span>
+                </div>
+                <div class="flex justify-between text-sm font-semibold text-emerald-600">
+                  <span>Handwritten Card</span>
+                  <span>FREE</span>
+                </div>
+                <div class="flex justify-between items-baseline pt-2 border-t border-blush-100">
+                  <span class="font-bold text-cocoa-900">Total</span>
+                  <span id="summaryTotalPrice" class="font-serif text-2xl font-bold text-terracotta-600">KES 400</span>
+                </div>
+              </div>
+
+              <button id="addCustomHamperBtn" type="button"
+                class="mt-5 w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-sm shadow-soft transition-all active:scale-95">
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                Add Custom Hamper to Cart
+              </button>
+              <button id="resetBuilderBtn" type="button"
+                class="mt-2.5 w-full text-xs font-bold text-cocoa-700/70 hover:text-terracotta-600 py-1.5 transition-colors">
+                Reset selections
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CUSTOMER LOVE / TESTIMONIALS -->
+    <section id="love" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-blush-500">Nairobi Loves Us</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Customer Love &amp; Reviews</h2>
+        <p class="mt-2 text-sm sm:text-base text-cocoa-700 font-medium">Real smiles from our amazing customers across
+          Nairobi &amp; Kiambu 💕</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="bg-white rounded-3xl p-6 border border-blush-100 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-3 text-sm">★★★★★</div>
+            <p class="text-sm text-cocoa-700 leading-relaxed font-medium">
+              “Ordered the Sweet Birthday Box for my best friend in Kilimani at 10 AM and it was delivered by 2 PM! The
+              packaging looked SO expensive even though I paid only KES 2,200.”
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-blush-50 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-blush-100 text-terracotta-600 font-bold flex items-center justify-center text-sm">
+              WN</div>
+            <div>
+              <div class="font-bold text-sm text-cocoa-900">Wanjiku Njoroge</div>
+              <div class="text-xs text-blush-500 font-semibold">Kilimani, Nairobi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-white rounded-3xl p-6 border border-blush-100 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-3 text-sm">★★★★★</div>
+            <p class="text-sm text-cocoa-700 leading-relaxed font-medium">
+              “The Build Your Own Hamper feature is a lifesaver. I made a custom coffee &amp; candle box for my sister
+              in Westlands and the handwritten card made her tear up. 10/10!”
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-blush-50 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-cream-200 text-cocoa-800 font-bold flex items-center justify-center text-sm">
+              BO</div>
+            <div>
+              <div class="font-bold text-sm text-cocoa-900">Brian Otieno</div>
+              <div class="text-xs text-blush-500 font-semibold">Westlands, Nairobi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-white rounded-3xl p-6 border border-blush-100 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-3 text-sm">★★★★★</div>
+            <p class="text-sm text-cocoa-700 leading-relaxed font-medium">
+              “Finally a Nairobi gift shop that is actually affordable! Delivery to Kasarani was only KES 250 and the
+              rider was super polite. Will definitely order again for Mother's Day.”
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-blush-50 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-blush-100 text-terracotta-600 font-bold flex items-center justify-center text-sm">
+              AH</div>
+            <div>
+              <div class="font-bold text-sm text-cocoa-900">Amina Hassan</div>
+              <div class="text-xs text-blush-500 font-semibold">Kasarani, Nairobi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ ACCORDION -->
+    <section id="faq" class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
+      <div class="text-center mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-blush-500">Got Questions?</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Frequently Asked Questions</h2>
+      </div>
+
+      <div id="faqAccordion" class="space-y-3">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-cream-200/70 border-t border-blush-100 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-blush-200/60">
+        <!-- Brand -->
+        <div>
+          <div class="font-script text-2xl text-terracotta-600">Zawadi Box</div>
+          <div class="text-[11px] uppercase tracking-[0.2em] font-bold text-blush-400 -mt-1 mb-3">Nairobi</div>
+          <p class="text-sm text-cocoa-700 font-medium leading-relaxed max-w-xs">
+            Making gifting sweet, aesthetic, and genuinely affordable across Nairobi &amp; Kiambu. Wrapped with care
+            every single day.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-cocoa-900 text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm font-semibold text-cocoa-700">
+            <li><a href="#shop" class="hover:text-terracotta-600 transition-colors">Shop Curated Hampers</a></li>
+            <li><a href="#builder" class="hover:text-terracotta-600 transition-colors">Build Your Own Hamper</a></li>
+            <li><a href="#love" class="hover:text-terracotta-600 transition-colors">Customer Love</a></li>
+            <li><a href="#faq" class="hover:text-terracotta-600 transition-colors">Delivery &amp; M-Pesa FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-bold text-cocoa-900 text-sm uppercase tracking-wider mb-3">Say Hello!</h4>
+          <ul class="space-y-2 text-sm font-semibold text-cocoa-700">
+            <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-blush-500"></i> Nairobi,
+              Kenya (Online Studio)</li>
+            <li class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-blush-500"></i> Mon – Sun:
+              8:00 AM – 7:00 PM</li>
+            <li class="flex items-center gap-2"><i data-lucide="message-circle" class="w-4 h-4 text-emerald-500"></i>
+              WhatsApp: <a href="https://wa.me/254739394883" target="_blank" rel="noopener noreferrer"
+                class="underline hover:text-terracotta-600">0739394883</a></li>
+            <li class="flex items-center gap-2"><i data-lucide="smartphone" class="w-4 h-4 text-emerald-600"></i> M-Pesa
+              Send Money: <strong class="text-cocoa-900">0745152850</strong></li>
+            <li class="flex items-center gap-2"><i data-lucide="instagram" class="w-4 h-4 text-blush-500"></i>
+              @zawadibox.nairobi</li>
+          </ul>
+          <a href="https://wa.me/254739394883?text=Hi%20Zawadi%20Box%20Nairobi!%20I'd%20love%20to%20order%20a%20gift%20hamper%20%F0%9F%8E%81"
+            target="_blank" rel="noopener noreferrer"
+            class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-sm transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            Chat on WhatsApp (0739394883)
+          </a>
+        </div>
+      </div>
+
+      <div
+        class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-semibold text-cocoa-700/75">
+        <span>© 2026 Zawadi Box Nairobi • M-Pesa: 0745152850 | WhatsApp: 0739394883</span>
+        <span>Made with 💕 for affordable gifting</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/254739394883?text=Hi%20Zawadi%20Box%20Nairobi!%20I%20have%20a%20question%20about%20your%20gift%20hampers%20%F0%9F%8E%81"
+    target="_blank" rel="noopener noreferrer" aria-label="Chat with Zawadi Box Nairobi on WhatsApp"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-xl hover:scale-105 transition-all">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- SLIDE-OVER SHOPPING CART DRAWER -->
+  <div id="cartOverlay" class="fixed inset-0 z-50 bg-cocoa-900/40 backdrop-blur-xs hidden transition-opacity"></div>
+  <aside id="cartDrawer"
+    class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-cream-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="px-6 py-4 bg-white border-b border-blush-100 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-xl">🛍️</span>
+        <h3 class="font-serif text-xl font-bold text-cocoa-900">Your Gift Cart</h3>
+      </div>
+      <button id="closeCartBtn" type="button"
+        class="p-2 rounded-full hover:bg-blush-50 text-cocoa-700 transition-colors" aria-label="Close cart">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Drawer Items -->
+    <div id="cartItemsContainer" class="flex-1 overflow-y-auto px-6 py-4 space-y-3.5">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- Drawer Footer: Delivery Zone & Totals -->
+    <div class="px-6 py-5 bg-white border-t border-blush-100 space-y-4">
+      <div>
+        <label for="deliveryZoneSelect"
+          class="block text-xs font-extrabold uppercase tracking-wider text-cocoa-700 mb-1.5">
+          Delivery Zone (Nairobi &amp; Kiambu)
+        </label>
+        <select id="deliveryZoneSelect"
+          class="w-full rounded-xl border border-blush-200 bg-cream-50 px-3.5 py-2.5 text-sm font-semibold text-cocoa-800 focus:outline-none focus:ring-2 focus:ring-blush-300">
+          <option value="200">CBD / Town — KES 200</option>
+          <option value="250">Kasarani / Kariobangi — KES 250</option>
+          <option value="300" selected>Westlands / Kilimani — KES 300</option>
+          <option value="350">South B / Lang'ata — KES 350</option>
+          <option value="400">Juja / Thika Road / Kiambu — KES 400</option>
+        </select>
+      </div>
+
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between font-semibold text-cocoa-700">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">KES 0</span>
+        </div>
+        <div class="flex justify-between font-semibold text-cocoa-700">
+          <span>Delivery Fee</span>
+          <span id="cartDeliveryFee">KES 300</span>
+        </div>
+        <div class="flex justify-between items-baseline pt-2 border-t border-dashed border-blush-200">
+          <span class="font-bold text-cocoa-900">Grand Total</span>
+          <span id="cartGrandTotal" class="font-serif text-2xl font-bold text-terracotta-600">KES 0</span>
+        </div>
+      </div>
+
+      <button id="proceedCheckoutBtn" type="button"
+        class="w-full py-3.5 px-5 rounded-full bg-terracotta-500 hover:bg-terracotta-600 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-sm shadow-soft transition-all flex items-center justify-center gap-2">
+        <span>Checkout via M-Pesa / WhatsApp</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- CHECKOUT MODAL (M-Pesa / WhatsApp Simulation) -->
+  <div id="checkoutModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-cocoa-900/50 backdrop-blur-xs overflow-y-auto">
+    <div class="bg-cream-50 w-full max-w-md rounded-3xl shadow-2xl border border-blush-200 overflow-hidden my-auto">
+      <!-- Form View -->
+      <div id="checkoutFormView" class="p-6 sm:p-7">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-serif text-2xl font-bold text-cocoa-900">Complete Your Order</h3>
+          <button id="closeModalBtn" type="button" class="p-1.5 rounded-full hover:bg-blush-100 text-cocoa-700"
+            aria-label="Close modal">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <p class="text-xs sm:text-sm text-cocoa-700 mb-4 font-medium">
+          Total to pay (including delivery): <strong id="modalTotalText" class="text-terracotta-600">KES 0</strong>
+        </p>
+
+        <!-- M-Pesa Send Money Card -->
+        <div class="mb-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">M-Pesa Send Money</div>
+              <div class="text-xl font-extrabold text-cocoa-900 tracking-wide">0745152850</div>
+            </div>
+            <button id="copyMpesaBtn" type="button" onclick="copyMpesaNumber()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition active:scale-95">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy Number</span>
+            </button>
+          </div>
+          <ol class="mt-2.5 text-[11px] text-cocoa-700 space-y-1 font-semibold list-decimal list-inside">
+            <li>Go to M-Pesa → <strong>Send Money</strong> → enter <strong>0745152850</strong></li>
+            <li>Enter the exact total amount shown above</li>
+            <li>Paste your M-Pesa confirmation code below (optional)</li>
+          </ol>
+        </div>
+
+        <form id="checkoutForm" class="space-y-3.5">
+          <div>
+            <label class="block text-xs font-bold text-cocoa-800 mb-1">Your Name</label>
+            <input type="text" id="custName" required placeholder="e.g., Faith Mwangi"
+              class="w-full rounded-xl border border-blush-200 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-cocoa-800 mb-1">Your Phone / Delivery Number</label>
+            <input type="tel" id="custPhone" required placeholder="0712 345 678"
+              class="w-full rounded-xl border border-blush-200 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-cocoa-800 mb-1">M-Pesa Confirmation Code <span
+                class="text-cocoa-700/60 font-medium">(if paid)</span></label>
+            <input type="text" id="mpesaCodeInput" placeholder="e.g., SGH4K92LM1"
+              class="w-full rounded-xl border border-blush-200 bg-white px-3.5 py-2.5 text-sm uppercase focus:outline-none focus:ring-2 focus:ring-blush-300" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-cocoa-800 mb-1">Payment Option</label>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="payMethod" value="M-Pesa Send Money (0745152850)" checked
+                  class="peer sr-only" />
+                <div
+                  class="rounded-xl border-2 border-blush-100 bg-white p-2.5 text-center text-xs font-bold text-cocoa-700 peer-checked:border-emerald-500 peer-checked:bg-emerald-50 peer-checked:text-emerald-700 transition">
+                  📱 M-Pesa (0745152850)
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payMethod" value="Order & Pay via WhatsApp" class="peer sr-only" />
+                <div
+                  class="rounded-xl border-2 border-blush-100 bg-white p-2.5 text-center text-xs font-bold text-cocoa-700 peer-checked:border-terracotta-500 peer-checked:bg-blush-50 peer-checked:text-terracotta-600 transition">
+                  💬 WhatsApp First
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit"
+            class="w-full py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-soft transition-all flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            Send Order to WhatsApp (0739394883)
+          </button>
+        </form>
+      </div>
+
+      <!-- Confirmation View -->
+      <div id="checkoutSuccessView" class="hidden p-8 text-center">
+        <div class="w-16 h-16 mx-auto rounded-full bg-blush-100 flex items-center justify-center text-3xl mb-4">
+          🎉
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-cocoa-900">Asante sana!</h3>
+        <p id="confirmationMsg" class="mt-2.5 text-sm text-cocoa-700 font-medium leading-relaxed">
+          Your cute hamper order summary is ready! Click below if WhatsApp didn't open automatically.
+        </p>
+        <div class="mt-4 p-3.5 rounded-2xl bg-white border border-blush-100 text-xs font-bold text-cocoa-700">
+          Order Ref: <span id="orderRefText" class="text-terracotta-600">ZBN-2026</span>
+        </div>
+        <a id="openWhatsAppFallbackBtn" href="https://wa.me/254739394883" target="_blank" rel="noopener noreferrer"
+          class="mt-4 w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Open WhatsApp (0739394883)
+        </a>
+        <button id="doneOrderBtn" type="button"
+          class="mt-2.5 w-full py-2.5 rounded-full bg-blush-100 hover:bg-blush-200 text-cocoa-800 font-bold text-xs">
+          Back to Shop
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastContainer"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    // =========================================================================
+    // DATA: Curated Hampers, Categories, Builder Options & FAQs
+    // =========================================================================
+    const CATEGORIES = [
+      'All',
+      'Men',
+      'Scents',
+      'Everything Pink',
+      'Cloth & Fashion',
+      'Baby',
+      'Mom & Dad',
+      "Valentine's",
+      'Graduation',
+      'Birthdays',
+      'Self-Care',
+      'Creative Picks'
+    ];
+
+    const HAMPERS = [
+      {
+        id: 'h1',
+        name: 'Sweet Birthday Box',
+        category: 'Birthdays',
+        price: 2200,
+        tag: 'Bestseller',
+        tagColor: 'bg-blush-500 text-white',
+        bg: 'from-blush-100 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80',
+        emoji: '🎂',
+        accentEmoji: '🎈',
+        desc: 'Vanilla scented candle, pastel ceramic mug, milk chocolates, fluffy socks & birthday card.'
+      },
+      {
+        id: 'h9',
+        name: "Gentleman's Classic Box",
+        category: 'Men',
+        price: 2800,
+        tag: 'For Him',
+        tagColor: 'bg-slate-800 text-white',
+        bg: 'from-slate-200/80 to-stone-100',
+        image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80',
+        emoji: '🧔',
+        accentEmoji: '⌚',
+        desc: 'Matte black watch, leather-style wallet, cologne body spray, dark chocolate & sleek card.'
+      },
+      {
+        id: 'h10',
+        name: 'Executive Scent & Sip',
+        category: 'Men',
+        price: 3400,
+        tag: 'For Him',
+        tagColor: 'bg-slate-800 text-white',
+        bg: 'from-stone-200/70 to-amber-50',
+        image: 'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80',
+        emoji: '🕶️',
+        accentEmoji: '☕',
+        desc: 'Woody Eau de Parfum (50ml), insulated travel tumbler, cotton socks & gourmet roasted nuts.'
+      },
+      {
+        id: 'h11',
+        name: 'Signature Scents Vault',
+        category: 'Scents',
+        price: 2600,
+        tag: 'Top Rated',
+        tagColor: 'bg-purple-500 text-white',
+        bg: 'from-purple-100/80 to-blush-50',
+        image: 'https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=600&q=80',
+        emoji: '🧴',
+        accentEmoji: '🌸',
+        desc: 'Body mist, mini perfume atomizer, reed diffuser, vanilla soy candle & fragrant wax melts.'
+      },
+      {
+        id: 'h12',
+        name: 'Everything Pink Dream',
+        category: 'Everything Pink',
+        price: 2350,
+        tag: 'Pink Obsessed',
+        tagColor: 'bg-pink-500 text-white',
+        bg: 'from-pink-200/80 to-rose-50',
+        image: 'https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80',
+        emoji: '🎀',
+        accentEmoji: '🌷',
+        desc: 'Pink insulated cup, strawberry lip gloss, satin scrunchies, pink plushie, chocolates & note.'
+      },
+      {
+        id: 'h13',
+        name: 'Pretty in Pink Mini',
+        category: 'Everything Pink',
+        price: 1500,
+        tag: 'Under KES 2,000',
+        tagColor: 'bg-emerald-500 text-white',
+        bg: 'from-pink-100 to-blush-50',
+        image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80',
+        emoji: '🩷',
+        accentEmoji: '✨',
+        desc: 'Blush ceramic mug, rose sheet mask, pink socks, pocket mirror & strawberry wafer treats.'
+      },
+      {
+        id: 'h14',
+        name: 'Cozy Cloth & Style Box',
+        category: 'Cloth & Fashion',
+        price: 2700,
+        tag: 'Wearable',
+        tagColor: 'bg-amber-600 text-white',
+        bg: 'from-amber-100/70 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80',
+        emoji: '🧣',
+        accentEmoji: '👕',
+        desc: 'Soft oversized cotton tee or pashmina scarf, matching aesthetic tote bag & cozy crew socks.'
+      },
+      {
+        id: 'h15',
+        name: 'Welcome Little One (Baby)',
+        category: 'Baby',
+        price: 2900,
+        tag: 'Baby Shower',
+        tagColor: 'bg-sky-500 text-white',
+        bg: 'from-sky-100/80 to-cream-50',
+        image: 'https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=80',
+        emoji: '🍼',
+        accentEmoji: '🧸',
+        desc: '100% cotton baby onesie, soft receiving blanket, cute mittens/booties, rattle toy & card.'
+      },
+      {
+        id: 'h16',
+        name: 'Queen Mom Appreciation',
+        category: 'Mom & Dad',
+        price: 2650,
+        tag: 'For Mom',
+        tagColor: 'bg-rose-500 text-white',
+        bg: 'from-rose-100 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=600&q=80',
+        emoji: '👑',
+        accentEmoji: '💐',
+        desc: 'Soft floral scarf, spiced Kenyan tea tin, lavender candle, honey jar & heartfelt Mom card.'
+      },
+      {
+        id: 'h17',
+        name: 'Super Dad Comfort Box',
+        category: 'Mom & Dad',
+        price: 2650,
+        tag: 'For Dad',
+        tagColor: 'bg-cocoa-800 text-white',
+        bg: 'from-stone-200/70 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80',
+        emoji: '🏆',
+        accentEmoji: '🫖',
+        desc: 'Classic belt or cap, Kenyan AA coffee, ceramic mug, roasted cashews & “Best Dad” card.'
+      },
+      {
+        id: 'h18',
+        name: "Valentine's Romance Box",
+        category: "Valentine's",
+        price: 3100,
+        tag: 'Love Edition',
+        tagColor: 'bg-red-500 text-white',
+        bg: 'from-red-100/80 to-blush-100',
+        image: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80',
+        emoji: '💘',
+        accentEmoji: '🌹',
+        desc: 'Preserved rose soap petals, Ferrero chocolates, romantic candle, mini teddy & love letter.'
+      },
+      {
+        id: 'h19',
+        name: 'Congrats Grad! Box',
+        category: 'Graduation',
+        price: 2450,
+        tag: 'Class of 2026',
+        tagColor: 'bg-indigo-600 text-white',
+        bg: 'from-indigo-100/80 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80',
+        emoji: '🎓',
+        accentEmoji: '🥳',
+        desc: 'Sparkling non-alcoholic grape juice, hardcover journal, gold pen, chocolates & grad card.'
+      },
+      {
+        id: 'h20',
+        name: 'Movie & Date Night Crate',
+        category: 'Creative Picks',
+        price: 2200,
+        tag: 'Creative',
+        tagColor: 'bg-orange-500 text-white',
+        bg: 'from-orange-100/70 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=600&q=80',
+        emoji: '🍿',
+        accentEmoji: '🎬',
+        desc: 'Gourmet popcorn, two hot cocoa sachets, cozy blanket socks, chocolates & couple game cards.'
+      },
+      {
+        id: 'h21',
+        name: 'New Home / Housewarming',
+        category: 'Creative Picks',
+        price: 2950,
+        tag: 'Creative',
+        tagColor: 'bg-teal-600 text-white',
+        bg: 'from-teal-100/70 to-cream-50',
+        image: 'https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=600&q=80',
+        emoji: '🏡',
+        accentEmoji: '🌿',
+        desc: 'Aesthetic reed diffuser, linen kitchen towel, wooden coasters, scented candle & “Bless This Home” note.'
+      },
+      {
+        id: 'h22',
+        name: 'Feel Better Soon Box',
+        category: 'Creative Picks',
+        price: 1750,
+        tag: 'Under KES 2,000',
+        tagColor: 'bg-emerald-500 text-white',
+        bg: 'from-yellow-100/60 to-cream-50',
+        image: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=600&q=80',
+        emoji: '🍋',
+        accentEmoji: '🍯',
+        desc: 'Pure Kenyan honey, ginger-lemon herbal tea, ceramic mug, soothing lip balm & warm wishes card.'
+      },
+      {
+        id: 'h3',
+        name: 'Cozy Self-Care Spa',
+        category: 'Self-Care',
+        price: 2800,
+        tag: 'Bestseller',
+        tagColor: 'bg-blush-500 text-white',
+        bg: 'from-rose-100 to-cream-100',
+        image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80',
+        emoji: '🛁',
+        accentEmoji: '🕯️',
+        desc: 'Hydrating sheet masks, rose bath salts, soy wax candle, silk scrunchie & soft face towel.'
+      }
+    ];
+
+    const BOX_SIZES = [
+      { id: 'petite', name: 'Petite Box', price: 400, desc: 'Fits 2–4 small goodies', emoji: '📦' },
+      { id: 'classic', name: 'Classic Box', price: 600, desc: 'Fits 4–6 goodies nicely', emoji: '🎀' },
+      { id: 'deluxe', name: 'Deluxe Box', price: 850, desc: 'Fits 6+ luxe goodies', emoji: '🎁' }
+    ];
+
+    const BUILDER_ITEMS = [
+      { id: 'candle', name: 'Scented Candle', price: 450, emoji: '🕯️' },
+      { id: 'choc', name: 'Milk Chocolates', price: 350, emoji: '🍫' },
+      { id: 'mug', name: 'Cute Ceramic Mug', price: 500, emoji: '☕' },
+      { id: 'plush', name: 'Mini Plushie', price: 650, emoji: '🧸' },
+      { id: 'socks', name: 'Cozy Fluffy Socks', price: 300, emoji: '🧦' },
+      { id: 'tea', name: 'Kenyan Tea Tin', price: 350, emoji: '🍵' },
+      { id: 'scrunchie', name: 'Satin Scrunchie', price: 200, emoji: '🌸' },
+      { id: 'mask', name: 'Spa Sheet Mask', price: 250, emoji: '✨' },
+      { id: 'card', name: 'Handwritten Card', price: 0, emoji: '💌' }
+    ];
+
+    const FAQS = [
+      {
+        q: 'How fast do you deliver in Nairobi & Kiambu?',
+        a: 'Orders placed before 2:00 PM qualify for same-day delivery across Nairobi (CBD, Westlands, Kilimani, Kasarani, Kariobangi, South B) and Kiambu/Thika Road. Orders after 2:00 PM are delivered the very next morning!'
+      },
+      {
+        q: 'How do I pay for my hamper?',
+        a: 'Simply use M-Pesa Send Money to 0745152850, paste your confirmation code in the checkout form, and send your order summary straight to our WhatsApp (0739394883)!'
+      },
+      {
+        q: 'Can I include a custom message or surprise someone?',
+        a: 'Yes! Every single hamper comes with a FREE handwritten card in cute calligraphy. You can also let us know if you want the delivery to be anonymous or a surprise.'
+      },
+      {
+        q: 'Are your hampers really customizable to my budget?',
+        a: '100%! Use our “Build Your Own Hamper” studio above to add only the items you want and watch the live KES total update as you pick.'
+      }
+    ];
+
+    // =========================================================================
+    // STATE & HELPERS
+    // =========================================================================
+    let activeCategory = 'All';
+    let cart = [];
+    let selectedBox = BOX_SIZES[0];
+    let selectedBuilderItems = new Set(['card']); // Free handwritten card included by default
+
+    function fmtKES(amount) {
+      return `KES ${Number(amount).toLocaleString('en-KE')}`;
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'toast-enter px-5 py-2.5 rounded-full bg-cocoa-900 text-white text-xs sm:text-sm font-bold shadow-lg flex items-center gap-2';
+      toast.innerHTML = `<span>✨</span><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(10px)';
+        toast.style.transition = 'all 0.25s ease';
+        setTimeout(() => toast.remove(), 250);
+      }, 2400);
+    }
+
+    // =========================================================================
+    // RENDER: Category Filter Tabs
+    // =========================================================================
+    function renderCategories() {
+      const container = document.getElementById('categoryTabs');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = cat === activeCategory;
+        return `
+          <button
+            type="button"
+            onclick="selectCategory('${cat}')"
+            class="whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all ${isActive
+            ? 'bg-terracotta-500 text-white shadow-soft scale-[1.02]'
+            : 'bg-white text-cocoa-700 border border-blush-200 hover:bg-blush-50'
+          }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderHampers();
+    }
+
+    // =========================================================================
+    // RENDER: Curated Hampers Grid
+    // =========================================================================
+    function renderHampers() {
+      const grid = document.getElementById('hampersGrid');
+      const filtered = activeCategory === 'All'
+        ? HAMPERS
+        : HAMPERS.filter(h => h.category === activeCategory);
+
+      grid.innerHTML = filtered.map(h => `
+        <article class="group bg-white rounded-3xl border border-blush-100 shadow-card overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300">
+          <!-- Realistic Photo Header -->
+          <div class="relative h-48 bg-gradient-to-br ${h.bg} overflow-hidden">
+            <img
+              src="${h.image}"
+              alt="${h.name}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x400/FFE4E8/B05D46?text=${encodeURIComponent(h.name)}';"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 text-[11px] font-extrabold px-2.5 py-1 rounded-full ${h.tagColor} shadow-sm">
+              ${h.tag}
+            </span>
+          </div>
+
+          <!-- Content -->
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-blush-500">${h.category}</div>
+            <h3 class="mt-0.5 font-serif text-lg font-bold text-cocoa-900 leading-snug">${h.name}</h3>
+            <p class="mt-1.5 text-xs text-cocoa-700/85 font-medium leading-relaxed flex-1">${h.desc}</p>
+
+            <div class="mt-4 pt-3.5 border-t border-blush-50 flex items-center justify-between gap-2">
+              <div class="font-serif text-xl font-bold text-terracotta-600">${fmtKES(h.price)}</div>
+              <button
+                type="button"
+                onclick="addHamperToCart('${h.id}')"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-blush-100 hover:bg-terracotta-500 text-cocoa-800 hover:text-white text-xs font-bold transition-colors active:scale-95"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function addHamperToCart(id) {
+      const hamper = HAMPERS.find(h => h.id === id);
+      if (!hamper) return;
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: hamper.id,
+          name: hamper.name,
+          price: hamper.price,
+          emoji: hamper.emoji,
+          qty: 1,
+          details: hamper.category
+        });
+      }
+      updateCartUI();
+      showToast(`Added "${hamper.name}" to your cart!`);
+    }
+
+    // =========================================================================
+    // RENDER: Interactive "Build Your Own Hamper" Studio
+    // =========================================================================
+    function renderBuilder() {
+      // Box sizes
+      const boxContainer = document.getElementById('boxSizeOptions');
+      boxContainer.innerHTML = BOX_SIZES.map(box => {
+        const isSelected = box.id === selectedBox.id;
+        return `
+          <button
+            type="button"
+            onclick="selectBoxSize('${box.id}')"
+            class="text-left p-4 rounded-2xl border-2 transition-all ${isSelected
+            ? 'border-terracotta-500 bg-blush-50 shadow-sm'
+            : 'border-blush-100 bg-cream-50/60 hover:border-blush-300'
+          }"
+          >
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-2xl">${box.emoji}</span>
+              <span class="text-xs font-extrabold text-terracotta-600">${fmtKES(box.price)}</span>
+            </div>
+            <div class="font-bold text-sm text-cocoa-900">${box.name}</div>
+            <div class="text-[11px] font-semibold text-cocoa-700/75 mt-0.5">${box.desc}</div>
+          </button>
+        `;
+      }).join('');
+
+      // Goodies
+      const itemsContainer = document.getElementById('builderItemsGrid');
+      itemsContainer.innerHTML = BUILDER_ITEMS.map(item => {
+        const isSelected = selectedBuilderItems.has(item.id);
+        return `
+          <button
+            type="button"
+            onclick="toggleBuilderItem('${item.id}')"
+            class="relative p-3.5 rounded-2xl border-2 text-left transition-all flex flex-col gap-1 ${isSelected
+            ? 'border-blush-500 bg-blush-50/90 shadow-xs'
+            : 'border-blush-100 bg-white hover:border-blush-200'
+          }"
+          >
+            <div class="flex items-center justify-between w-full">
+              <span class="text-2xl">${item.emoji}</span>
+              <span class="w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-bold ${isSelected ? 'bg-blush-500 text-white' : 'bg-blush-50 text-blush-300'
+          }">
+                ${isSelected ? '✓' : '+'}
+              </span>
+            </div>
+            <div class="font-bold text-xs sm:text-sm text-cocoa-900 mt-1">${item.name}</div>
+            <div class="text-xs font-extrabold ${item.price === 0 ? 'text-emerald-600' : 'text-terracotta-600'}">
+              ${item.price === 0 ? 'FREE' : fmtKES(item.price)}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      // Live summary
+      const chosenItems = BUILDER_ITEMS.filter(i => selectedBuilderItems.has(i.id));
+      const itemsTotal = chosenItems.reduce((sum, i) => sum + i.price, 0);
+      const grandTotal = selectedBox.price + itemsTotal;
+
+      document.getElementById('builderCapacityHint').textContent = `${chosenItems.length} item${chosenItems.length === 1 ? '' : 's'} selected`;
+      document.getElementById('summaryBoxTitle').textContent = selectedBox.name;
+      document.getElementById('summaryBoxPrice').textContent = fmtKES(selectedBox.price);
+      document.getElementById('summaryItemsPrice').textContent = fmtKES(itemsTotal);
+      document.getElementById('summaryTotalPrice').textContent = fmtKES(grandTotal);
+
+      const summaryList = document.getElementById('summaryItemsList');
+      if (chosenItems.length === 0) {
+        summaryList.innerHTML = `<div class="text-xs text-cocoa-700/60 italic py-2">Tap goodies on the left to fill your cute box!</div>`;
+      } else {
+        summaryList.innerHTML = chosenItems.map(item => `
+          <div class="flex items-center justify-between text-xs font-semibold text-cocoa-800 bg-cream-50 px-3 py-2 rounded-xl">
+            <span class="flex items-center gap-2"><span>${item.emoji}</span>${item.name}</span>
+            <span class="${item.price === 0 ? 'text-emerald-600' : 'text-terracotta-600'} font-bold">${item.price === 0 ? 'FREE' : fmtKES(item.price)}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function selectBoxSize(id) {
+      const box = BOX_SIZES.find(b => b.id === id);
+      if (!box) return;
+      selectedBox = box;
+      renderBuilder();
+    }
+
+    function toggleBuilderItem(id) {
+      if (selectedBuilderItems.has(id)) {
+        selectedBuilderItems.delete(id);
+      } else {
+        selectedBuilderItems.add(id);
+      }
+      renderBuilder();
+    }
+
+    document.getElementById('addCustomHamperBtn').addEventListener('click', () => {
+      const chosenItems = BUILDER_ITEMS.filter(i => selectedBuilderItems.has(i.id));
+      const itemsTotal = chosenItems.reduce((sum, i) => sum + i.price, 0);
+      const total = selectedBox.price + itemsTotal;
+      const note = document.getElementById('customNoteInput').value.trim();
+      const itemNames = chosenItems.map(i => i.name).join(', ');
+      const details = note ? `${itemNames} • Note: "${note}"` : itemNames;
+
+      cart.push({
+        id: `custom-${Date.now()}`,
+        name: `Custom ${selectedBox.name}`,
+        price: total,
+        emoji: '🎀',
+        qty: 1,
+        details: details || 'Empty gift box with satin ribbon'
+      });
+
+      updateCartUI();
+      showToast(`Added Custom ${selectedBox.name} to cart!`);
+      openCart();
+    });
+
+    document.getElementById('resetBuilderBtn').addEventListener('click', () => {
+      selectedBox = BOX_SIZES[0];
+      selectedBuilderItems = new Set(['card']);
+      document.getElementById('customNoteInput').value = '';
+      renderBuilder();
+      showToast('Hamper studio reset!');
+    });
+
+    // =========================================================================
+    // CART DRAWER LOGIC
+    // =========================================================================
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartDrawer = document.getElementById('cartDrawer');
+
+    function openCart() {
+      cartOverlay.classList.remove('hidden');
+      cartDrawer.classList.remove('translate-x-full');
+    }
+
+    function closeCart() {
+      cartOverlay.classList.add('hidden');
+      cartDrawer.classList.add('translate-x-full');
+    }
+
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+    document.getElementById('deliveryZoneSelect').addEventListener('change', updateCartUI);
+
+    function changeQty(index, delta) {
+      if (!cart[index]) return;
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cartCountBadge').textContent = totalQty;
+
+      const container = document.getElementById('cartItemsContainer');
+      const checkoutBtn = document.getElementById('proceedCheckoutBtn');
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 text-cocoa-700/70">
+            <span class="text-5xl mb-3">🛍️</span>
+            <p class="font-serif text-lg font-bold text-cocoa-900">Your cart is empty</p>
+            <p class="text-xs font-medium mt-1 max-w-[200px]">Add a cute curated hamper or build your own custom box!</p>
+          </div>
+        `;
+        checkoutBtn.disabled = true;
+      } else {
+        checkoutBtn.disabled = false;
+        container.innerHTML = cart.map((item, idx) => `
+          <div class="bg-white rounded-2xl p-3.5 border border-blush-100 shadow-xs flex gap-3 items-start">
+            <div class="w-12 h-12 rounded-xl bg-blush-50 flex items-center justify-center text-2xl shrink-0">
+              ${item.emoji || '🎁'}
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-bold text-sm text-cocoa-900 truncate">${item.name}</h4>
+                <button type="button" onclick="removeFromCart(${idx})" class="text-cocoa-700/45 hover:text-rose-500 text-xs" aria-label="Remove item">✕</button>
+              </div>
+              ${item.details ? `<p class="text-[11px] text-cocoa-700/70 line-clamp-2 mt-0.5">${item.details}</p>` : ''}
+              <div class="mt-2 flex items-center justify-between">
+                <span class="font-bold text-sm text-terracotta-600">${fmtKES(item.price * item.qty)}</span>
+                <div class="inline-flex items-center gap-2 bg-cream-100 rounded-full px-2 py-0.5">
+                  <button type="button" onclick="changeQty(${idx}, -1)" class="w-5 h-5 rounded-full hover:bg-white text-cocoa-800 font-bold text-xs flex items-center justify-center">−</button>
+                  <span class="text-xs font-bold text-cocoa-900 min-w-[14px] text-center">${item.qty}</span>
+                  <button type="button" onclick="changeQty(${idx}, 1)" class="w-5 h-5 rounded-full hover:bg-white text-cocoa-800 font-bold text-xs flex items-center justify-center">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const delivery = cart.length === 0 ? 0 : (parseInt(document.getElementById('deliveryZoneSelect').value, 10) || 0);
+      document.getElementById('cartSubtotal').textContent = fmtKES(subtotal);
+      document.getElementById('cartDeliveryFee').textContent = fmtKES(delivery);
+      document.getElementById('cartGrandTotal').textContent = fmtKES(subtotal + delivery);
+    }
+
+    // =========================================================================
+    // CHECKOUT MODAL & WHATSAPP / M-PESA HELPERS
+    // =========================================================================
+    function copyMpesaNumber() {
+      const num = '0745152850';
+      const temp = document.createElement('textarea');
+      temp.value = num;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied M-Pesa number: 0745152850');
+      } catch (err) {
+        showToast('M-Pesa number: 0745152850');
+      }
+      document.body.removeChild(temp);
+    }
+
+    const checkoutModal = document.getElementById('checkoutModal');
+    const checkoutFormView = document.getElementById('checkoutFormView');
+    const checkoutSuccessView = document.getElementById('checkoutSuccessView');
+
+    document.getElementById('proceedCheckoutBtn').addEventListener('click', () => {
+      const subtotal = cart.reduce((s, c) => s + (c.price * c.qty), 0);
+      const delivery = parseInt(document.getElementById('deliveryZoneSelect').value, 10) || 0;
+      document.getElementById('modalTotalText').textContent = fmtKES(subtotal + delivery);
+      checkoutFormView.classList.remove('hidden');
+      checkoutSuccessView.classList.add('hidden');
+      closeCart();
+      checkoutModal.classList.remove('hidden');
+      checkoutModal.classList.add('flex');
+    });
+
+    function closeModal() {
+      checkoutModal.classList.add('hidden');
+      checkoutModal.classList.remove('flex');
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('checkoutForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim() || 'Friend';
+      const phone = document.getElementById('custPhone').value.trim();
+      const mpesaCode = document.getElementById('mpesaCodeInput').value.trim().toUpperCase();
+      const method = document.querySelector('input[name="payMethod"]:checked').value;
+      const zoneSelect = document.getElementById('deliveryZoneSelect');
+      const zoneText = zoneSelect.options[zoneSelect.selectedIndex].text;
+      const delivery = parseInt(zoneSelect.value, 10) || 0;
+      const subtotal = cart.reduce((s, c) => s + (c.price * c.qty), 0);
+      const grandTotal = subtotal + delivery;
+      const ref = `ZBN-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      const itemsLines = cart.map(item =>
+        `• ${item.qty}x ${item.name} (${fmtKES(item.price * item.qty)})${item.details ? `\n   _${item.details}_` : ''}`
+      ).join('\n');
+
+      const waMessage = [
+        `🎀 *New Order — Zawadi Box Nairobi*`,
+        `Order Ref: *${ref}*`,
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Delivery Zone: ${zoneText}`,
+        ``,
+        `*Items:*`,
+        itemsLines,
+        ``,
+        `Subtotal: ${fmtKES(subtotal)}`,
+        `Delivery: ${fmtKES(delivery)}`,
+        `*Grand Total: ${fmtKES(grandTotal)}*`,
+        `Payment: ${method}`,
+        mpesaCode ? `M-Pesa Code: *${mpesaCode}*` : `M-Pesa Code: _(Will share shortly)_`
+      ].join('\n');
+
+      const waUrl = `https://wa.me/254739394883?text=${encodeURIComponent(waMessage)}`;
+
+      document.getElementById('orderRefText').textContent = ref;
+      document.getElementById('openWhatsAppFallbackBtn').href = waUrl;
+      document.getElementById('confirmationMsg').innerHTML = `Thank you, <strong>${name}</strong>! Your order summary (<strong>${fmtKES(grandTotal)}</strong>) is ready to send to our WhatsApp (<strong>0739394883</strong>).`;
+
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      checkoutFormView.classList.add('hidden');
+      checkoutSuccessView.classList.remove('hidden');
+      cart = [];
+      updateCartUI();
+    });
+
+    document.getElementById('doneOrderBtn').addEventListener('click', () => {
+      closeModal();
+      document.getElementById('checkoutForm').reset();
+    });
+
+    // =========================================================================
+    // RENDER: FAQ Accordion
+    // =========================================================================
+    function renderFAQs() {
+      const container = document.getElementById('faqAccordion');
+      container.innerHTML = FAQS.map((item, idx) => `
+        <div class="bg-white rounded-2xl border border-blush-100 shadow-xs overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaq(${idx})"
+            class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-cocoa-900 hover:bg-blush-50/40 transition-colors"
+          >
+            <span>${item.q}</span>
+            <span id="faqIcon-${idx}" class="text-blush-500 text-xl font-bold leading-none transition-transform">+</span>
+          </button>
+          <div id="faqAns-${idx}" class="hidden px-5 pb-4 text-sm text-cocoa-700 leading-relaxed font-medium">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleFaq(idx) {
+      const ans = document.getElementById(`faqAns-${idx}`);
+      const icon = document.getElementById(`faqIcon-${idx}`);
+      const isHidden = ans.classList.contains('hidden');
+      ans.classList.toggle('hidden', !isHidden);
+      icon.textContent = isHidden ? '−' : '+';
+    }
+
+    // =========================================================================
+    // INIT
+    // =========================================================================
+    renderCategories();
+    renderHampers();
+    renderBuilder();
+    renderFAQs();
+    updateCartUI();
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
